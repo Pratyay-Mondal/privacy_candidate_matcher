@@ -1,0 +1,26 @@
+Lebenslauf: Sophie Weber
+Kontakt:
+E-Mail: sophie.weber@tum.de
+Telefon: 089 45678901
+Adresse: Leopoldstraße 45, 80802 München, Deutschland
+LinkedIn: https://www.linkedin.com/in/sophie-weber-frontend
+GitHub: https://github.com/sophieweber
+
+Akademische Ausbildung:
+- B.Sc. Informatik, Technische Universität München (TUM) (2021 – 2024)
+  Schwerpunkt: Software Engineering, Human-Computer Interaction (HCI) und Web-Architekturen.
+
+Praktische Erfahrung & Projekte:
+- Frontend-Entwicklerin (Werkstudentin), Digital Media Munich GmbH (2023 – 2024):
+  * Konzeption und Implementierung modularer UI-Komponenten mit React 18, Next.js (App Router) und TypeScript.
+  * Styling und Designsysteme mit Tailwind CSS und Shadcn/ui.
+  * Optimierung von Core Web Vitals und Barrierefreiheit (a11y) nach WCAG-Standards.
+- Universitätsprojekt "Campus Navigator" (2023):
+  * Entwicklung einer interaktiven Web-App zur Raumsuche mit TypeScript und REST API Anbindung.
+  * CI/CD Automatisierung mit GitHub Actions und Vercel.
+
+Technische Kenntnisse:
+- Frontend: TypeScript, JavaScript (ES6+), React, Next.js, Tailwind CSS, Redux Toolkit, CSS/SCSS.
+- Backend & Datenbanken: REST APIs, Grundlagen Python, Node.js, SQLite.
+- Tools: Git, Figma, Docker (Grundkenntnisse), Webpack/Vite.
+- Sprachen: Deutsch (Muttersprache), Englisch (Sehr gut / B2+).

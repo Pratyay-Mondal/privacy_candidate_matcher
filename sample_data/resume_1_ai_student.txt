@@ -1,0 +1,29 @@
+Lebenslauf: Lukas Schmidt
+Kontakt:
+E-Mail: lukas.schmidt@uni-wuerzburg.de
+Telefon: +49 176 98765432
+Adresse: Am Hubland 12, 97074 Würzburg, Deutschland
+LinkedIn: https://www.linkedin.com/in/lukas-schmidt-ai
+GitHub: https://github.com/lukas-schmidt
+
+Akademische Ausbildung:
+- M.Sc. Artificial Intelligence & Informatik, Universität Würzburg (2023 – vorauss. 2025)
+  Schwerpunkte: Deep Learning, Natural Language Processing, Lokale Sprachmodelle.
+- B.Sc. Informatik, Julius-Maximilians-Universität Würzburg (2019 – 2023)
+  Bachelorarbeit: "Evaluierung lokaler LLMs zur DSGVO-konformen Textklassifikation" (Note 1.3).
+
+Praktische Erfahrung & Projekte:
+- Studentische Hilfskraft KI-Entwicklung, Lehrstuhl für Informatik (2023 – Heute):
+  * Aufbau einer lokalen RAG-Pipeline mit PyTorch, LangChain und Ollama (Qwen2.5 und Llama 3).
+  * Entwicklung von High-Throughput FastAPI Microservices zur Textinferenz.
+  * Containerisierung der Inferenz-Workloads mit Docker und PostgreSQL pgvector.
+- Full-Stack Web-Entwickler (Freiberuflich, 2022 – 2023):
+  * Entwicklung responsiver Webapplikationen mit Next.js, React, TypeScript und Tailwind CSS.
+  * Integration von REST-APIs und Zustandsverwaltung mit Zustand/TanStack Query.
+
+Technische Kenntnisse:
+- Programmiersprachen: Python (Experte), TypeScript, JavaScript, SQL.
+- KI & Backend: FastAPI, PyTorch, Ollama, Hugging Face, LangChain, RAG-Architekturen.
+- Frontend & Styling: React, Next.js, Tailwind CSS, HTML5, CSS3.
+- Tools & Dev: Docker, Git, Linux, PostgreSQL, CI/CD.
+- Sprachen: Deutsch (Muttersprache), Englisch (Fließend / C1).

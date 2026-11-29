@@ -1,0 +1,26 @@
+Lebenslauf: Florian Fischer
+Kontakt:
+E-Mail: f.fischer@berlin-tech.de
+Telefon: +49 30 12345678
+Adresse: Friedrichstraße 102, 10117 Berlin, Deutschland
+Website: https://florianfischer.dev
+GitHub: https://github.com/ffischer-data
+
+Akademische Ausbildung:
+- B.Sc. Wirtschaftsinformatik & Data Analytics, Hochschule für Wirtschaft Berlin (2020 – 2023)
+  Schwerpunkt: Business Intelligence, Statistische Datenanalyse, Informationssysteme.
+
+Praktische Erfahrung & Projekte:
+- Junior Data Analyst, E-Commerce Analytics Berlin (2023 – Heute):
+  * Erstellung interaktiver Management-Dashboards mit Tableau und Power BI.
+  * Extraktion, Transformation und Bereinigung großer Datensätze mit Python (Pandas, NumPy) und SQL.
+  * Statistische A/B-Testanalysen und Konversionsratenoptimierung.
+- Praktikant Business Intelligence, Retail Systems GmbH (2022 – 2023):
+  * Entwicklung komplexer SQL-Abfragen in PostgreSQL und Snowflake Data Warehouses.
+  * Automatisierte ETL-Berichterstattung mit Python-Skripten und Cron-Jobs.
+
+Technische Kenntnisse:
+- Datenanalyse: SQL (PostgreSQL, MySQL), Python (Pandas, NumPy, Matplotlib), Tableau, Power BI, Excel.
+- Entwicklung & Web: Grundlegende Python Skripte, Git, Bash.
+- Methoden: ETL-Pipelines, deskriptive & explorative Statistik, A/B-Testing.
+- Sprachen: Deutsch (Muttersprache), Englisch (Gut / B2).

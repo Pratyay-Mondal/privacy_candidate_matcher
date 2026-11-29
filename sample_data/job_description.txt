@@ -1,0 +1,25 @@
+Stellenanzeige: Werkstudent AI & Full-Stack Developer (m/w/d)
+Unternehmen: Deutsche KI-Lösungen GmbH
+Standort: München / Hybrid (50% Remote)
+Arbeitszeit: 15–20 Std. / Woche
+Sprachen: Deutsch (fließend / B2+) und Englisch
+
+Über uns:
+Wir entwickeln innovative, datenschutzkonforme KI-Lösungen für mittelständische Unternehmen in der DACH-Region. Unsere Kernarchitektur setzt auf lokale Open-Source LLMs, On-Premise Infrastruktur und moderne Web-Frontends, um maximale DSGVO-Konformität zu garantieren.
+
+Ihre Aufgaben:
+- Entwicklung und Optimierung von RESTful Microservices mit Python und FastAPI.
+- Integration lokaler Sprachmodelle (Ollama, vLLM, Qwen, Llama 3) in bestehende Geschäftsanwendungen.
+- Konzeptionierung und Umsetzung moderner, benutzerfreundlicher Web-Oberflächen mit TypeScript, React oder Next.js sowie Tailwind CSS.
+- Anbindung von Vektordatenbanken und Aufbau von RAG (Retrieval-Augmented Generation) Pipelines.
+- Automatisierung von Bereitstellungsprozessen mittels Docker und CI/CD-Pipelines.
+- Sicherstellung strenger Datenschutzstandards (DSGVO Art. 25 & Art. 32 Privacy by Design).
+
+Ihr Profil:
+- Eingeschriebener Student (m/w/d) der Informatik, Wirtschaftsinformatik, Data Science, Künstlichen Intelligenz oder eines verwandten Studiengangs.
+- Fundierte praktische Programmiererfahrung in Python (FastAPI, PyTorch oder Hugging Face).
+- Erfahrung in der Frontend-Entwicklung mit React, Next.js und TypeScript.
+- Verständnis für Prompt Engineering, lokales Modell-Hosting (Ollama) und RAG-Architekturen.
+- Sicherer Umgang mit Git, Docker und relationalen Datenbanken (PostgreSQL/SQL).
+- Ausgeprägtes Qualitätsbewusstsein, analytisches Denkvermögen und Freude an agiler Teamarbeit.
+
